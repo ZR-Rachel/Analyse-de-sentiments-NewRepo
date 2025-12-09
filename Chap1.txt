@@ -1,0 +1,25 @@
+Le présent document expose les différentes étapes franchies afin de mener à bien cette thèse.
+
+Ces étapes se traduisent à travers cinq chapitres.
+
+
+Nous commençons dans le premier chapitre par introduire le cadre général du travail en présentant l’organisme d’accueil, à savoir le contexte, la problématique que traite ce thèse, les méthodologies utilisées et la planification du thèse.
+
+Ensuite, dans le second chapitre nous entamons une description de tous les domaines ainsi qu’un état de l’art qui consiste à étudier quelques solutions existantes en relevant ses caractéristiques et en proposant la solution adoptée.
+
+Dans le troisième chapitre, nous spécifions les fonctionnalités et les besoins issus de la proposition effectuée dans le chapitre précédent.
+
+L’architecture et la phase conception de la solution font l’objet du quatrième chapitre dans lequel nous détaillons notre solution pour répondre aux problèmes aussi bien au niveau conceptuel que technique. Puis, nous présentons les fonctionnalités de base ainsi que les diagrammes nécessaires à la conception de la solution.
+
+Enfin, nous exposons dans le cinquième et dernier chapitre le travail réalisé en décrivant l’environnement de développement, les choix techniques, les différentes interfaces et une évaluation de la solution.
+
+Nous concluons ce rapport par une conclusion générale résumant les principales fonctionnalités réalisées et proposant quelques perspectives en vue d’élargir et d’améliorer ce travail.
+
+
+
+
+
+
+
+
+
